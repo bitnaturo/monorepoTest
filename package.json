@@ -1,0 +1,13 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "pnpm": {
+    "overrides": {
+      "react": "19.2.3",
+      "react-dom": "19.2.3"
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

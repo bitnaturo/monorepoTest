@@ -1,0 +1,25 @@
+/node_modules
+/.pnpm-store
+
+# Monorepo build outputs
+**/node_modules
+**/.next
+**/dist
+**/build
+**/coverage
+
+# Tooling caches
+**/.turbo
+**/.cache
+**/.eslintcache
+**/*.tsbuildinfo
+
+# Environment files
+**/.env
+**/.env.*
+
+# OS files
+.DS_Store
+
+# Local backup for the former nested repository
+/.git-backup-apps-web/
